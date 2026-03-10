@@ -5,29 +5,24 @@ function Principal() {
     const servicesData = [
         {
             id: 1,
-            title: "UI/UX Design",
-            description: "Criação de interfaces intuitivas, acessíveis e focadas na experiência do usuário."
+            title: "HTML5 & CSS3",
+            description: "Estruturação semântica e estilização responsiva, focando em acessibilidade e layouts modernos com Flexbox e Grid."
         },
         {
             id: 2,
-            title: "Infraestrutura AWS",
-            description: "Arquitetura, deploy e manutenção de soluções escaláveis na nuvem."
+            title: "JavaScript",
+            description: "Manipulação do DOM, consumo de APIs e lógica de programação para criar interatividade e dinamismo."
         },
         {
             id: 3,
-            title: "IA & Game Dev",
-            description: "Desenvolvimento de jogos integrados com algoritmos de Inteligência Artificial."
+            title: "Git & GitHub",
+            description: "Controle de versão profissional, gestão de branches e colaboração via Pull Requests."
         },
         {
             id: 4,
-            title: "Engenharia de Dados",
-            description: "Estruturação de dashboards em Power BI e modelagem de dados para tomada de decisão."
+            title: "Docker",
+            description: "Criação de ambientes de desenvolvimento isolados e containerização de aplicações, garantindo que o projeto rode em qualquer máquina."
         },
-        {
-            id: 5,
-            title: "Engenharia de Dados",
-            description: "Estruturação de dashboards em Power BI e modelagem de dados para tomada de decisão."
-        }
     ];
     return (
         <main>
@@ -35,7 +30,7 @@ function Principal() {
                 <Banner />
             </section>
 
-            <section id="services" className="cards-section">
+            <section id="aboutme" className="cards-section">
                 <h2>Minhas Especialidades</h2>
                 <div id="cards-container" className="cards-grid">
                     {servicesData.map((service) => (

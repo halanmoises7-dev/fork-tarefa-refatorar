@@ -3,6 +3,7 @@
     width: 90%;
     margin: auto;
     text-align: center;
+    scroll-margin-top: 50px;
 }
 
 .cards-section h2 {
